@@ -9,8 +9,8 @@ deliberately tiny and deterministic: the same line, every run.
 import os
 
 LINE = (
-    "I'm out of office until Monday; for urgent matters, please "
-    "panic quietly and pretend this email was a group project."
+    "Out of office until Monday: my houseplant is covering for me "
+    "— it can't open attachments, but unlike me, it has boundaries."
 )
 
 
